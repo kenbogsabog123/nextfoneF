@@ -1,0 +1,8 @@
+{
+  "name": "nextfone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Refurbished phone store with an account database (SQLite)",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13" }
+}

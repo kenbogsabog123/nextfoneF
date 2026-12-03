@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NextFone | Refurbished &amp; second-hand phones</title>
+  <meta name="description" content="NextFone student project: a store for refurbished and second-hand phones.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f766e'/><rect x='10' y='5' width='12' height='22' rx='3' fill='white'/></svg>">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="promo">Student demo store. No real orders or payments. Try voucher <strong>NEXT10</strong></p>
+  <header class="header">
+    <div class="wrap header__row">
+      <a class="logo" href="#/">Next<span>Fone</span></a>
+      <form class="search" id="search-form" role="search">
+        <input id="search-input" type="search" placeholder="Search phones or brands" aria-label="Search phones">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="header__actions">
+        <button class="chip" id="theme-toggle" type="button">Dark mode</button>
+        <a class="chip" id="account-link" href="#/account">Sign in</a>
+        <a class="chip chip--accent" href="#/cart">Cart <b id="cart-count">0</b></a>
+      </div>
+    </div>
+    <nav class="wrap nav" aria-label="Main">
+      <a href="#/">Home</a>
+      <a href="#/shop">Shop</a>
+      <a href="#/grades">Condition grades</a>
+      <a href="#/orders">My orders</a>
+      <a href="#/admin">Admin</a>
+      <a href="#/about">About the Developers</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>NextFone</strong> is a Web Programming class project. Products, prices and orders are simulated.</p>
+      <p>Brand and model names belong to their respective owners.</p>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/views/catalog.js"></script>
+  <script src="js/views/product.js"></script>
+  <script src="js/views/cart.js"></script>
+  <script src="js/views/account.js"></script>
+  <script src="js/views/admin.js"></script>
+  <script src="js/views/info.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
