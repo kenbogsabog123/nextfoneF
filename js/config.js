@@ -20,9 +20,9 @@ NF.config = {
     p2: { src: "assets/phones/IP12.jpg", credit: "" }, // iPhone 12
     p3: { src: "assets/phones/IP13.jpg", credit: "" }, // iPhone 13
     p4: { src: "assets/phones/IPSE.jpg", credit: "" }, // iPhone SE (2020)
-    p5: { src: "assets/phones/G21.jpg", credit: "" }, // Galaxy S21
-    p6: { src: "assets/phones/G22.jpg", credit: "" }, // Galaxy S22
-    p7: { src: "assets/phones/G23.jpg", credit: "" }, // Galaxy A54
+    p5: { src: "assets/phones/GS21.jpg", credit: "" }, // Galaxy S21
+    p6: { src: "assets/phones/GS22.jpg", credit: "" }, // Galaxy S22
+    p7: { src: "assets/phones/GS23.jpg", credit: "" }, // Galaxy A54
     p8: { src: "assets/phones/P1.jpg", credit: "" }, // Pixel 6a
     p9: { src: "assets/phones/P7.jpg", credit: "" }, // Pixel 7
     p10: { src: "assets/phones/RN12.jpg", credit: "" }, // Redmi Note 12
